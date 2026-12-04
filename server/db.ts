@@ -3,7 +3,9 @@ import path from 'node:path';
 import { DatabaseSync } from 'node:sqlite';
 import { DAERAH_UNIT, DEFAULT_MONTH, DEFAULT_YEAR, DESA_LIST, KELOMPOK_LIST } from '../src/shared/hierarchy.ts';
 
-const DATA_DIR = path.resolve(process.cwd(), 'data');
+const DATA_DIR = process.env.DATA_DIR
+  ? path.resolve(process.env.DATA_DIR)
+  : path.resolve(process.cwd(), 'data');
 const DB_PATH = path.join(DATA_DIR, 'rekapitulasi.db');
 
 let dbInstance: DatabaseSync | null = null;

@@ -207,8 +207,17 @@ export function LoginView({
             </div>
           </div>
 
-          <div className="mt-10 border-t border-white/10 pt-5 flex items-center justify-between text-xs text-slate-400">
-            <span>Daerah BJN TIMUR · 4 Desa · 29 Kelompok</span>
+          <div className="mt-10 border-t border-white/10 pt-5 space-y-2 text-xs text-slate-400">
+            <div className="flex items-center justify-between">
+              <span>Daerah BJN TIMUR · 4 Desa · 29 Kelompok</span>
+            </div>
+            {authStatus.isStandaloneMode && (
+              <p className="text-[11px] leading-relaxed text-emerald-200/80">
+                Mode GitHub Pages Statis: data tersimpan di browser ini dan sinkron antar-tab.
+                Untuk sinkronisasi lintas perangkat, hubungkan URL server backend melalui{' '}
+                <span className="font-mono">VITE_API_URL</span>.
+              </p>
+            )}
           </div>
         </section>
 
