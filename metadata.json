@@ -1,0 +1,6 @@
+{
+  "name": "Sistem Rekapitulasi Nominal BJN TIMUR",
+  "description": "Aplikasi web penginputan data nominal tingkat Kelompok dengan rekapitulasi real-time otomatis untuk tingkat Desa dan Daerah.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
